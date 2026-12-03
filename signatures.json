@@ -35,5 +35,12 @@
   "tailscale:1.104.7:arm_64": "3LKxMRpWOWJVni+erViW/PgMf90k0cU=",
   "tailscale:1.104.7:x86": "xUa8yL6mi9hRmr1Xm+nZ0X1XNbpAlCc=",
   "tailscale:1.104.7:x86_64": "1XqVXmhz9suW6YbLw0vBN0PQzAYvUo0=",
-  "tailscale:1.104.7:x86_ce53xx": "+XUsz3TLCTMeBtTqTyh1PN2c3RbDSjk="
+  "tailscale:1.104.7:x86_ce53xx": "+XUsz3TLCTMeBtTqTyh1PN2c3RbDSjk=",
+  "tailscale:1.106.3:arm-x19": "uQjDHHBnNEo7glT2+bOstR8WyfD859o=",
+  "tailscale:1.106.3:arm-x31": "FZVK9vhfdZrllVLNR5uUVfsb5cDA/p0=",
+  "tailscale:1.106.3:arm-x41": "BBg/Bp7AoM3FOmBLjASW1dL6iq2elTM=",
+  "tailscale:1.106.3:arm_64": "4KjYDz964WKiuCfTc2DG+MX447p3Lec=",
+  "tailscale:1.106.3:x86": "dDJsHY/1ZhObsERVMWdszFKFLwuSbnI=",
+  "tailscale:1.106.3:x86_64": "R3eI1pl6WAXc0zgeyRf57qSl1eZySN0=",
+  "tailscale:1.106.3:x86_ce53xx": "oAKrkymRlYak6vZAOYuDq+dk/6QWldQ="
 }
