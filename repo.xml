@@ -1,31 +1,31 @@
 <?xml version='1.0' encoding='utf-8'?>
 <plugins>
-  <cachechk>202612032015</cachechk>
+  <cachechk>202612050159</cachechk>
   <item>
     <name>Emby Server</name>
     <internalName>EmbyServer</internalName>
-    <changeLog>https://github.com/fansys/qnap/releases/tag/emby-4.10.2.0</changeLog>
+    <changeLog>https://github.com/fansys/qnap/releases/tag/emby-4.10.3.0</changeLog>
     <category>Fansy</category>
     <type>Entertainment</type>
     <icon80>https://gh.fansy.life/https://raw.githubusercontent.com/fansys/qnap/master/assets/emby-icon.gif</icon80>
     <icon100>https://gh.fansy.life/https://raw.githubusercontent.com/fansys/qnap/master/assets/emby-icon.gif</icon100>
-    <description>Patched Emby QNAP x86_64 package for 4.10.2.0.
+    <description>Patched Emby QNAP x86_64 package for 4.10.3.0.
 
-Upstream: https://github.com/MediaBrowser/Emby.Releases/releases/tag/4.10.2.0
+Upstream: https://github.com/MediaBrowser/Emby.Releases/releases/tag/4.10.3.0
 
 Signed with the repository self-signed certificate for integrity only; this signature does not pass QNAP QoS trust verification.
 </description>
     <fwVersion>4.3.4</fwVersion>
-    <version>4.10.2.0</version>
+    <version>4.10.3.0</version>
     <platform>
       <platformID>TS-NASX86</platformID>
-      <location>https://gh.fansy.life/https://github.com/fansys/qnap/releases/download/emby-4.10.2.0/emby-server-qnap_4.10.2.0_x86_64_patched.qpkg</location>
-      <signature>UBD6hck7uMX4KvZXC69l5VAOEJKItA==</signature>
+      <location>https://gh.fansy.life/https://github.com/fansys/qnap/releases/download/emby-4.10.3.0/emby-server-qnap_4.10.3.0_x86_64_patched.qpkg</location>
+      <signature>+Hj/r+mvkIkgFfMOyc80wCXcNqz1dQ==</signature>
     </platform>
-    <publishedDate>2026-10-21 22:35:40</publishedDate>
+    <publishedDate>2026-12-05 01:59:35</publishedDate>
     <maintainer>Emby QNAP Repository</maintainer>
     <developer>MediaBrowser</developer>
-    <forumLink>https://github.com/fansys/qnap/releases/tag/emby-4.10.2.0</forumLink>
+    <forumLink>https://github.com/fansys/qnap/releases/tag/emby-4.10.3.0</forumLink>
     <language>English</language>
     <snapshot />
     <bannerImg />
@@ -41,123 +41,123 @@ Signed with the repository self-signed certificate for integrity only; this sign
     <icon100>https://download.qnap.com/QPKG/images/QPKG_100/Tailscale_100.png</icon100>
     <description>Tailscale is a mesh VPN that makes it easy to connect your devices, wherever they are.</description>
     <fwVersion>4.3.4</fwVersion>
-    <version>1.106.3</version>
+    <version>1.106.4</version>
     <platform>
       <platformID>TS-NASX86</platformID>
-      <location>https://gh.fansy.life/https://github.com/fansys/qnap/releases/download/tailscale-1.106.3/Tailscale_1.106.3_x86_64.qpkg</location>
-      <signature>R3eI1pl6WAXc0zgeyRf57qSl1eZySN0=</signature>
+      <location>https://gh.fansy.life/https://github.com/fansys/qnap/releases/download/tailscale-1.106.4/Tailscale_1.106.4_x86_64.qpkg</location>
+      <signature>6v+IgP+z4j3kj3adPyFih787+cmGKTQ=</signature>
     </platform>
     <platform>
       <platformID>TS-NASARM_64</platformID>
-      <location>https://gh.fansy.life/https://github.com/fansys/qnap/releases/download/tailscale-1.106.3/Tailscale_1.106.3_arm_64.qpkg</location>
-      <signature>4KjYDz964WKiuCfTc2DG+MX447p3Lec=</signature>
+      <location>https://gh.fansy.life/https://github.com/fansys/qnap/releases/download/tailscale-1.106.4/Tailscale_1.106.4_arm_64.qpkg</location>
+      <signature>pSzyuKfHTBAFhJzyUx/vZyMW8r1MwZ4=</signature>
     </platform>
     <platform>
       <platformID>TS-X16</platformID>
-      <location>https://gh.fansy.life/https://github.com/fansys/qnap/releases/download/tailscale-1.106.3/Tailscale_1.106.3_arm_64.qpkg</location>
-      <signature>4KjYDz964WKiuCfTc2DG+MX447p3Lec=</signature>
+      <location>https://gh.fansy.life/https://github.com/fansys/qnap/releases/download/tailscale-1.106.4/Tailscale_1.106.4_arm_64.qpkg</location>
+      <signature>pSzyuKfHTBAFhJzyUx/vZyMW8r1MwZ4=</signature>
     </platform>
     <platform>
       <platformID>TS-X28A</platformID>
-      <location>https://gh.fansy.life/https://github.com/fansys/qnap/releases/download/tailscale-1.106.3/Tailscale_1.106.3_arm_64.qpkg</location>
-      <signature>4KjYDz964WKiuCfTc2DG+MX447p3Lec=</signature>
+      <location>https://gh.fansy.life/https://github.com/fansys/qnap/releases/download/tailscale-1.106.4/Tailscale_1.106.4_arm_64.qpkg</location>
+      <signature>pSzyuKfHTBAFhJzyUx/vZyMW8r1MwZ4=</signature>
     </platform>
     <platform>
       <platformID>TS-X32</platformID>
-      <location>https://gh.fansy.life/https://github.com/fansys/qnap/releases/download/tailscale-1.106.3/Tailscale_1.106.3_arm_64.qpkg</location>
-      <signature>4KjYDz964WKiuCfTc2DG+MX447p3Lec=</signature>
+      <location>https://gh.fansy.life/https://github.com/fansys/qnap/releases/download/tailscale-1.106.4/Tailscale_1.106.4_arm_64.qpkg</location>
+      <signature>pSzyuKfHTBAFhJzyUx/vZyMW8r1MwZ4=</signature>
     </platform>
     <platform>
       <platformID>TS-X32U</platformID>
-      <location>https://gh.fansy.life/https://github.com/fansys/qnap/releases/download/tailscale-1.106.3/Tailscale_1.106.3_arm_64.qpkg</location>
-      <signature>4KjYDz964WKiuCfTc2DG+MX447p3Lec=</signature>
+      <location>https://gh.fansy.life/https://github.com/fansys/qnap/releases/download/tailscale-1.106.4/Tailscale_1.106.4_arm_64.qpkg</location>
+      <signature>pSzyuKfHTBAFhJzyUx/vZyMW8r1MwZ4=</signature>
     </platform>
     <platform>
       <platformID>TS-X33</platformID>
-      <location>https://gh.fansy.life/https://github.com/fansys/qnap/releases/download/tailscale-1.106.3/Tailscale_1.106.3_arm_64.qpkg</location>
-      <signature>4KjYDz964WKiuCfTc2DG+MX447p3Lec=</signature>
+      <location>https://gh.fansy.life/https://github.com/fansys/qnap/releases/download/tailscale-1.106.4/Tailscale_1.106.4_arm_64.qpkg</location>
+      <signature>pSzyuKfHTBAFhJzyUx/vZyMW8r1MwZ4=</signature>
     </platform>
     <platform>
       <platformID>TS-X33EU</platformID>
-      <location>https://gh.fansy.life/https://github.com/fansys/qnap/releases/download/tailscale-1.106.3/Tailscale_1.106.3_arm_64.qpkg</location>
-      <signature>4KjYDz964WKiuCfTc2DG+MX447p3Lec=</signature>
+      <location>https://gh.fansy.life/https://github.com/fansys/qnap/releases/download/tailscale-1.106.4/Tailscale_1.106.4_arm_64.qpkg</location>
+      <signature>pSzyuKfHTBAFhJzyUx/vZyMW8r1MwZ4=</signature>
     </platform>
     <platform>
       <platformID>TS-X33U</platformID>
-      <location>https://gh.fansy.life/https://github.com/fansys/qnap/releases/download/tailscale-1.106.3/Tailscale_1.106.3_arm_64.qpkg</location>
-      <signature>4KjYDz964WKiuCfTc2DG+MX447p3Lec=</signature>
+      <location>https://gh.fansy.life/https://github.com/fansys/qnap/releases/download/tailscale-1.106.4/Tailscale_1.106.4_arm_64.qpkg</location>
+      <signature>pSzyuKfHTBAFhJzyUx/vZyMW8r1MwZ4=</signature>
     </platform>
     <platform>
       <platformID>TS-X35</platformID>
-      <location>https://gh.fansy.life/https://github.com/fansys/qnap/releases/download/tailscale-1.106.3/Tailscale_1.106.3_arm_64.qpkg</location>
-      <signature>4KjYDz964WKiuCfTc2DG+MX447p3Lec=</signature>
+      <location>https://gh.fansy.life/https://github.com/fansys/qnap/releases/download/tailscale-1.106.4/Tailscale_1.106.4_arm_64.qpkg</location>
+      <signature>pSzyuKfHTBAFhJzyUx/vZyMW8r1MwZ4=</signature>
     </platform>
     <platform>
       <platformID>TS-X35A</platformID>
-      <location>https://gh.fansy.life/https://github.com/fansys/qnap/releases/download/tailscale-1.106.3/Tailscale_1.106.3_arm_64.qpkg</location>
-      <signature>4KjYDz964WKiuCfTc2DG+MX447p3Lec=</signature>
+      <location>https://gh.fansy.life/https://github.com/fansys/qnap/releases/download/tailscale-1.106.4/Tailscale_1.106.4_arm_64.qpkg</location>
+      <signature>pSzyuKfHTBAFhJzyUx/vZyMW8r1MwZ4=</signature>
     </platform>
     <platform>
       <platformID>TS-X35EU</platformID>
-      <location>https://gh.fansy.life/https://github.com/fansys/qnap/releases/download/tailscale-1.106.3/Tailscale_1.106.3_arm_64.qpkg</location>
-      <signature>4KjYDz964WKiuCfTc2DG+MX447p3Lec=</signature>
+      <location>https://gh.fansy.life/https://github.com/fansys/qnap/releases/download/tailscale-1.106.4/Tailscale_1.106.4_arm_64.qpkg</location>
+      <signature>pSzyuKfHTBAFhJzyUx/vZyMW8r1MwZ4=</signature>
     </platform>
     <platform>
       <platformID>TS-X42</platformID>
-      <location>https://gh.fansy.life/https://github.com/fansys/qnap/releases/download/tailscale-1.106.3/Tailscale_1.106.3_arm_64.qpkg</location>
-      <signature>4KjYDz964WKiuCfTc2DG+MX447p3Lec=</signature>
+      <location>https://gh.fansy.life/https://github.com/fansys/qnap/releases/download/tailscale-1.106.4/Tailscale_1.106.4_arm_64.qpkg</location>
+      <signature>pSzyuKfHTBAFhJzyUx/vZyMW8r1MwZ4=</signature>
     </platform>
     <platform>
       <platformID>TS-XA28A</platformID>
-      <location>https://gh.fansy.life/https://github.com/fansys/qnap/releases/download/tailscale-1.106.3/Tailscale_1.106.3_arm_64.qpkg</location>
-      <signature>4KjYDz964WKiuCfTc2DG+MX447p3Lec=</signature>
+      <location>https://gh.fansy.life/https://github.com/fansys/qnap/releases/download/tailscale-1.106.4/Tailscale_1.106.4_arm_64.qpkg</location>
+      <signature>pSzyuKfHTBAFhJzyUx/vZyMW8r1MwZ4=</signature>
     </platform>
     <platform>
       <platformID>TS-X41</platformID>
-      <location>https://gh.fansy.life/https://github.com/fansys/qnap/releases/download/tailscale-1.106.3/Tailscale_1.106.3_arm-x41.qpkg</location>
-      <signature>BBg/Bp7AoM3FOmBLjASW1dL6iq2elTM=</signature>
+      <location>https://gh.fansy.life/https://github.com/fansys/qnap/releases/download/tailscale-1.106.4/Tailscale_1.106.4_arm-x41.qpkg</location>
+      <signature>cSOfxcFSYROOk6zLFP8AQg/t03GK4nw=</signature>
     </platform>
     <platform>
       <platformID>TS-X31P2</platformID>
-      <location>https://gh.fansy.life/https://github.com/fansys/qnap/releases/download/tailscale-1.106.3/Tailscale_1.106.3_arm-x41.qpkg</location>
-      <signature>BBg/Bp7AoM3FOmBLjASW1dL6iq2elTM=</signature>
+      <location>https://gh.fansy.life/https://github.com/fansys/qnap/releases/download/tailscale-1.106.4/Tailscale_1.106.4_arm-x41.qpkg</location>
+      <signature>cSOfxcFSYROOk6zLFP8AQg/t03GK4nw=</signature>
     </platform>
     <platform>
       <platformID>TS-X31P3</platformID>
-      <location>https://gh.fansy.life/https://github.com/fansys/qnap/releases/download/tailscale-1.106.3/Tailscale_1.106.3_arm-x41.qpkg</location>
-      <signature>BBg/Bp7AoM3FOmBLjASW1dL6iq2elTM=</signature>
+      <location>https://gh.fansy.life/https://github.com/fansys/qnap/releases/download/tailscale-1.106.4/Tailscale_1.106.4_arm-x41.qpkg</location>
+      <signature>cSOfxcFSYROOk6zLFP8AQg/t03GK4nw=</signature>
     </platform>
     <platform>
       <platformID>TS-X31X</platformID>
-      <location>https://gh.fansy.life/https://github.com/fansys/qnap/releases/download/tailscale-1.106.3/Tailscale_1.106.3_arm-x41.qpkg</location>
-      <signature>BBg/Bp7AoM3FOmBLjASW1dL6iq2elTM=</signature>
+      <location>https://gh.fansy.life/https://github.com/fansys/qnap/releases/download/tailscale-1.106.4/Tailscale_1.106.4_arm-x41.qpkg</location>
+      <signature>cSOfxcFSYROOk6zLFP8AQg/t03GK4nw=</signature>
     </platform>
     <platform>
       <platformID>TS-X31XU</platformID>
-      <location>https://gh.fansy.life/https://github.com/fansys/qnap/releases/download/tailscale-1.106.3/Tailscale_1.106.3_arm-x41.qpkg</location>
-      <signature>BBg/Bp7AoM3FOmBLjASW1dL6iq2elTM=</signature>
+      <location>https://gh.fansy.life/https://github.com/fansys/qnap/releases/download/tailscale-1.106.4/Tailscale_1.106.4_arm-x41.qpkg</location>
+      <signature>cSOfxcFSYROOk6zLFP8AQg/t03GK4nw=</signature>
     </platform>
     <platform>
       <platformID>TS-531P</platformID>
-      <location>https://gh.fansy.life/https://github.com/fansys/qnap/releases/download/tailscale-1.106.3/Tailscale_1.106.3_arm-x41.qpkg</location>
-      <signature>BBg/Bp7AoM3FOmBLjASW1dL6iq2elTM=</signature>
+      <location>https://gh.fansy.life/https://github.com/fansys/qnap/releases/download/tailscale-1.106.4/Tailscale_1.106.4_arm-x41.qpkg</location>
+      <signature>cSOfxcFSYROOk6zLFP8AQg/t03GK4nw=</signature>
     </platform>
     <platform>
       <platformID>TS-X31</platformID>
-      <location>https://gh.fansy.life/https://github.com/fansys/qnap/releases/download/tailscale-1.106.3/Tailscale_1.106.3_arm-x31.qpkg</location>
-      <signature>FZVK9vhfdZrllVLNR5uUVfsb5cDA/p0=</signature>
+      <location>https://gh.fansy.life/https://github.com/fansys/qnap/releases/download/tailscale-1.106.4/Tailscale_1.106.4_arm-x31.qpkg</location>
+      <signature>8W7cWBwMMoj+a8HKs5R+O+BgPnC1orQ=</signature>
     </platform>
     <platform>
       <platformID>TS-ARM-X19</platformID>
-      <location>https://gh.fansy.life/https://github.com/fansys/qnap/releases/download/tailscale-1.106.3/Tailscale_1.106.3_arm-x19.qpkg</location>
-      <signature>uQjDHHBnNEo7glT2+bOstR8WyfD859o=</signature>
+      <location>https://gh.fansy.life/https://github.com/fansys/qnap/releases/download/tailscale-1.106.4/Tailscale_1.106.4_arm-x19.qpkg</location>
+      <signature>I2uuPJKW3XTmfHa1jul/G6+yuOe09QI=</signature>
     </platform>
     <platform>
       <platformID>OLD_X86</platformID>
-      <location>https://gh.fansy.life/https://github.com/fansys/qnap/releases/download/tailscale-1.106.3/Tailscale_1.106.3_x86.qpkg</location>
-      <signature>dDJsHY/1ZhObsERVMWdszFKFLwuSbnI=</signature>
+      <location>https://gh.fansy.life/https://github.com/fansys/qnap/releases/download/tailscale-1.106.4/Tailscale_1.106.4_x86.qpkg</location>
+      <signature>xGfSJwWWnYU45SRoG9ne5AMxwtrYyI0=</signature>
     </platform>
-    <publishedDate>2026-12-03 20:14:18</publishedDate>
+    <publishedDate>2026-12-05 01:57:29</publishedDate>
     <maintainer>Tailscale mirror</maintainer>
     <developer>Tailscale, Inc.</developer>
     <forumLink>https://tailscale.com/docs/integrations/qnap</forumLink>
